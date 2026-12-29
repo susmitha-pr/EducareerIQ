@@ -1,0 +1,77 @@
+{
+  "Data Analyst": {
+    "description": "Transform operational datasets into executive insights using SQL, Python, statistics, and BI dashboards.",
+    "requirements": [
+      {"skill": "SQL", "weight": "High", "level": 85},
+      {"skill": "Python", "weight": "High", "level": 80},
+      {"skill": "Pandas", "weight": "High", "level": 80},
+      {"skill": "Microsoft Excel", "weight": "High", "level": 80},
+      {"skill": "Statistics & Probability", "weight": "High", "level": 75},
+      {"skill": "Data Visualization", "weight": "Medium", "level": 78},
+      {"skill": "Power BI", "weight": "High", "level": 75},
+      {"skill": "PostgreSQL", "weight": "Medium", "level": 70},
+      {"skill": "Scikit-learn", "weight": "Low", "level": 65},
+      {"skill": "Communication", "weight": "Medium", "level": 75}
+    ]
+  },
+  "Python Developer": {
+    "description": "Design scalable backend services, automation pipelines, REST APIs, and database-backed applications.",
+    "requirements": [
+      {"skill": "Python", "weight": "High", "level": 90},
+      {"skill": "Object-Oriented Programming", "weight": "High", "level": 80},
+      {"skill": "FastAPI / Flask", "weight": "High", "level": 78},
+      {"skill": "Django", "weight": "Medium", "level": 75},
+      {"skill": "PostgreSQL", "weight": "High", "level": 78},
+      {"skill": "REST APIs", "weight": "High", "level": 80},
+      {"skill": "Automated Testing", "weight": "Medium", "level": 75},
+      {"skill": "Git & GitHub", "weight": "Medium", "level": 78},
+      {"skill": "Docker", "weight": "Medium", "level": 70},
+      {"skill": "Problem Solving", "weight": "Medium", "level": 78}
+    ]
+  },
+  "Web Developer": {
+    "description": "Build accessible, responsive full-stack web applications with modern frontend frameworks and APIs.",
+    "requirements": [
+      {"skill": "HTML5 & CSS3", "weight": "High", "level": 85},
+      {"skill": "JavaScript", "weight": "High", "level": 85},
+      {"skill": "React", "weight": "High", "level": 80},
+      {"skill": "TypeScript", "weight": "High", "level": 75},
+      {"skill": "Node.js & Express", "weight": "Medium", "level": 75},
+      {"skill": "REST APIs", "weight": "High", "level": 78},
+      {"skill": "PostgreSQL", "weight": "Medium", "level": 72},
+      {"skill": "Git & GitHub", "weight": "Medium", "level": 75},
+      {"skill": "Automated Testing", "weight": "Low", "level": 68},
+      {"skill": "Team Collaboration", "weight": "Low", "level": 72}
+    ]
+  },
+  "Software Developer": {
+    "description": "Architect reliable software systems grounded in DSA, OOP, databases, automated testing, and cloud CI/CD.",
+    "requirements": [
+      {"skill": "Data Structures & Algorithms", "weight": "High", "level": 85},
+      {"skill": "Object-Oriented Programming", "weight": "High", "level": 85},
+      {"skill": "Java / C++", "weight": "High", "level": 80},
+      {"skill": "Python", "weight": "Medium", "level": 75},
+      {"skill": "SQL", "weight": "High", "level": 78},
+      {"skill": "System Design", "weight": "High", "level": 75},
+      {"skill": "Automated Testing", "weight": "Medium", "level": 78},
+      {"skill": "Git & GitHub", "weight": "Medium", "level": 80},
+      {"skill": "Cloud & CI/CD", "weight": "Medium", "level": 70},
+      {"skill": "Problem Solving", "weight": "High", "level": 82}
+    ]
+  },
+  "Business Analyst": {
+    "description": "Bridge stakeholders and engineering teams through requirements engineering, KPI modeling, SQL, and BI.",
+    "requirements": [
+      {"skill": "Requirements Engineering", "weight": "High", "level": 85},
+      {"skill": "SQL", "weight": "High", "level": 78},
+      {"skill": "Microsoft Excel", "weight": "High", "level": 85},
+      {"skill": "Power BI", "weight": "High", "level": 78},
+      {"skill": "Business Process Modeling", "weight": "Medium", "level": 80},
+      {"skill": "Agile & Scrum", "weight": "Medium", "level": 78},
+      {"skill": "Data Visualization", "weight": "Medium", "level": 75},
+      {"skill": "Statistics & Probability", "weight": "Low", "level": 70},
+      {"skill": "Communication", "weight": "High", "level": 88},
+      {"skill": "Problem Solving", "weight": "Medium", "level": 80}
+    ]
+  }
+}

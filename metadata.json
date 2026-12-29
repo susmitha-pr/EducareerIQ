@@ -1,0 +1,8 @@
+{
+  "name": "CareerLens",
+  "description": "Student Skill Gap & Career Readiness Analytics platform for PDF resume parsing, job-domain matching, and personalized learning roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
